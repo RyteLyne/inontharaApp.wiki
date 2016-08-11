@@ -1,4 +1,5 @@
-Document format for message exchange:
+
+Document format for message exchange: 
 
 ```Document:
 {
@@ -8,12 +9,19 @@ DocumentHeader:
 DocumentType:
 Author: <SubscriberId>
 OrganizationId:
+Datetime: 
+DocumentId:(message Id)
+}
+
+DocumentSubHeader:
+{
 ChannelId :
 ProgramId :
 ModeratorId:
-DocumentId:(message Id)
-Datetime: 
+
+
 }
+
 DocumentBody :
 {
 
