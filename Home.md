@@ -18,21 +18,26 @@ DocumentSubHeader:
 ChannelId :
 ProgramId :
 ModeratorId:
+}
+
 
 
 }
-
 DocumentBody :
 {
 
-Document_Preview :
+ApplicationSpecificData:
 {
+FeedPreview:{
 Heading:
 Thumbnail:
 ContentPreview: (preview text)
 AuthorAvatar: (photo) (useridavatar.png)
 AuthorName: <Subscriber's Name >
 Datetime : 
+TimeLine: <boolean>
+}
+
 }
 Document_Details :
 {
