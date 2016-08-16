@@ -1,4 +1,4 @@
-[
+`[
   {
     "DocumentHeader": {
       "DocumentType": "ProgramTable",
@@ -393,4 +393,4 @@
     "_attachments": "attachments/",
     "_ts": 1471357492
   }
-]
+]`
