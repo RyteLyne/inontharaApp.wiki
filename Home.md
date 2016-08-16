@@ -11,13 +11,14 @@ Author: <SubscriberId>
 OrganizationId:
 Datetime: 
 DocumentId:(message Id)
+tags: "1c/princpledesk@chungling || 5c/princpledesk@chunglin"
 }
 
 DocumentSubHeader:
 {
-ChannelId :
-ProgramId :
-ModeratorId:
+ChannelId :1c@chunling
+ProgramId :1c/princpledesk@chungling
+ModeratorId:24562@chungling
 }
 
 
