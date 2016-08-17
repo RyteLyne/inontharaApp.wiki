@@ -26,6 +26,9 @@
 			"SubscriberRole": "teacher",
 			"previlageLevels": {
 				"myclass_program": "rwx",
+"myclass_program2": "rwx"
+}
+
 				"SubscribedChannels": ["12B", "School", "management", "1B"],
 				"realtivityToOtherDocuments": {
 					"father_SubscriptionID": ["3452@chungling"],
