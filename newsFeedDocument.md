@@ -1,7 +1,6 @@
 
-Document format for message exchange: 
-
-```{
+```
+{
   "DocumentHeader": {
     "DocumentType": "NewsFeed",
     "Author": "Shreyamsa Puttaiah",
