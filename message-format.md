@@ -1,6 +1,8 @@
 ```
 {
-	"messages": [{
+	"messages": [
+
+                 {
 			"type": "image",
 			"source": "nps_user_23265.jpg",
 			"addtional": "nothing special"
@@ -19,4 +21,6 @@
 			"addtional": "nothing special"
 
 		}
+           ]
+}
 ```
