@@ -7,7 +7,7 @@
 
 		}, {
 			"type": "text",
-			"source": "nps_user_23265.jpg",
+			"source": "this is simple text to be rendered",
 			"addtional": "nothing special"
 
 		},
@@ -15,7 +15,7 @@
 
 		{
 			"type": "heading",
-			"source": "nps_user_23265.jpg",
+			"source": "this is simple heading to be renderede",
 			"addtional": "nothing special"
 
 		}
